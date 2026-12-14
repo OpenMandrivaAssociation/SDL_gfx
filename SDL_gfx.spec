@@ -4,12 +4,13 @@
 
 Summary:	SDL graphics drawing primitives and other support functions
 Name:		SDL_gfx
-Version:	2.0.27
+Version:	2.0.28
 Release:	1
 License:	LGPLv2+
 Group:		System/Libraries
 Url:		https://www.ferzkopp.net/~aschiffler/Software/SDL_gfx-2.0/index.html
-Source0:	http://www.ferzkopp.net/Software/SDL_gfx-2.0/%{name}-%{version}.tar.gz
+#Source0:	http://www.ferzkopp.net/Software/SDL_gfx-2.0/%{name}-%{version}.tar.gz
+Source0:	https://github.com/ferzkopp/SDL_gfx/archive/v%{version}/%{name}-%{version}.tar.gz
 BuildRequires:	autoconf
 BuildRequires:	automake
 BuildRequires:	libtool-base
